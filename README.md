@@ -5,3 +5,6 @@
 <div align="center">
   <img src="/README/image-2025822310272.png" alt="image-2025822310272.png" style="max-width: 100%;">
 </div>
+
+### 致谢
+https://github.com/antoinec4/waveshare_7in_LVLG_platformIO
